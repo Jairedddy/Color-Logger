@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test *)",
+      "Bash(npm run *)",
+      "Bash(node -e \"const log = require\\('./index.cjs'\\); log.info\\('cjs ok'\\)\")",
+      "Bash(npm pack *)"
+    ]
+  }
+}

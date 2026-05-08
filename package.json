@@ -1,0 +1,49 @@
+{
+    "name": "color-logger",
+    "version": "1.0.0",
+    "description": "A minimal, colored console logger for Node.js with zero runtime dependencies.",
+    "type": "module",
+    "main": "./index.js",
+    "exports": {
+        ".": {
+            "import": "./index.js",
+            "require": "./index.cjs"
+        }
+    },
+    "scripts": {
+        "test": "node --test test/",
+        "test:watch": "node --test --watch test/",
+        "build:cjs": "node scripts/build-cjs.js",
+        "prepublishOnly": "npm test && npm run build:cjs"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Jairedddy/Color-Logger.git"
+    },
+    "bugs": {
+        "url": "https://github.com/Jairedddy/Color-Logger/issues"
+    },
+    "homepage": "https://github.com/Jairedddy/Color-Logger#readme",
+    "files": [
+        "src/",
+        "index.js",
+        "index.cjs",
+        "README.md",
+        "LICENSE"
+    ],
+    "keywords": [
+        "logger",
+        "console",
+        "log",
+        "colors",
+        "cli",
+        "minimal",
+        "zero-dependency"
+    ],
+    "author": "Jai Reddy <jaishukreddy7@gmail.com>",
+    "license": "MIT",
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "devDependencies": {}
+}
